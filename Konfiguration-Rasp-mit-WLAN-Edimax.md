@@ -11,7 +11,7 @@ sudo apt-get install dnsmasq hostapd
 sudo systemctl stop dnsmasq
 sudo systemctl stop hostapd
 
-`/etc/network/interfaces 
+` #/etc/network/interfaces 
  
 auto lo 
 iface lo inet loopback
