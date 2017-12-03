@@ -12,14 +12,6 @@ sudo apt-get install dnsmasq hostapd
 sudo systemctl stop dnsmasq
 sudo systemctl stop hostapd`
 
-`wget http://www.juergenkeil.de/download/hostapd-0.8.rtl871xdrv.gz
-gunzip hostapd.edimax.new.gz                                     
-sudo mv /usr/sbin/hostapd /usr/sbin/hostapd.bak                  
-sudo mv hostapd.edimax.new /usr/sbin/                            
-sudo ln -sf /usr/sbin/hostapd.edimax.new /usr/sbin/hostapd       
-sudo chown root.root /usr/sbin/hostapd                           
-sudo chmod 755 /usr/sbin/hostapd`
-
 `/etc/network/interfaces 
  
 auto lo 
