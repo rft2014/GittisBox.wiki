@@ -32,3 +32,53 @@ broadcast 192.168.66.255
  
 up service hostapd restart
 up service dnsmasq restart`
+
+***
+`# /etc/default/hostapd
+ 
+DAEMON_CONF="/etc/hostapd.conf"`
+
+***
+`# /etc/hostapd.conf
+ 
+# Schnittstelle
+interface=wlan0
+ 
+# Treiber
+driver=nl80211
+ 
+# WLAN Konfiguration
+ssid=Klassenserver 
+channel=1
+hw_mode=g
+ 
+# ESSID sichtbar
+ignore_broadcast_ssid=0
+ 
+# Verschluesselung wpa2
+wpa=2
+wpa_key_mgmt=WPA-PSK
+rsn_pairwise=CCMP
+wpa_passphrase=buelowianer
+auth_algs=3
+ 
+# Schluesselintervalle
+wpa_group_rekey=600
+wpa_ptk_rekey=600
+wpa_gmk_rekey=86400
+ 
+# Laendereinstellungen
+country_code=DE
+ieee80211d=1
+ 
+# MAC Authentifizierung (0=Aus)
+macaddr_acl=0`
+
+***
+`# /etc/dnsmasq.conf
+ 
+interface=wlan0
+no-dhcp-interface=eth0
+dhcp-range=interface:wlan0,192.168.66.100,192.168.66.200,infinite`
+
+***
