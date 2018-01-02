@@ -82,3 +82,6 @@ WLAN Adapter: Edimax EW-7612UAn v2
 
     sudo apt-get update
     sudo apt-get install nginx nodejs npm
+# Aktuelle Version von Nodejs installieren
+    curl -sL https://deb.nodesource.com/setup_8.x | sudo bash -
+    sudo apt-get install -y nodejs
