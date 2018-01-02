@@ -78,3 +78,7 @@ WLAN Adapter: Edimax EW-7612UAn v2
     dhcp-range=interface:wlan0,192.168.66.100,192.168.66.200,infinite  
  
 ***
+### Programminstallation
+
+sudo apt-get update
+sudo apt-get install nginx nodejs npm
