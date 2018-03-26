@@ -13,6 +13,7 @@
     cd gittisbox
 
 ### Install uWSGI in das virtualenv
-    pip
+    pip install uwsgi
+    _(python2.7-dev muss installiert sein, war es aber schon)_
 
 
