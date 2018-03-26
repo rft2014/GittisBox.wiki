@@ -14,6 +14,6 @@
 
 ### Install uWSGI in das virtualenv
     pip install uwsgi
-    _(python2.7-dev muss installiert sein, war es aber schon)_
+    (python2.7-dev muss installiert sein, war es aber schon)
 
 
