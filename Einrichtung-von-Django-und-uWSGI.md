@@ -1,15 +1,14 @@
 # Vorbereitung
-sudo apt-get install python-pip
+   sudo apt-get install python-pip
+   sudo pip install virtualenv virtualenvwrapper
 
-sudo pip install virtualenv virtualenvwrapper
+   mkdir gittisbox
 
-mkdir gittisbox
+   virtualenv arsenius
 
-virtualenv arsenius
+   cd arsenius
 
-cd arsenius
-
-source bin/activate
+   source bin/activate
 
 
 
