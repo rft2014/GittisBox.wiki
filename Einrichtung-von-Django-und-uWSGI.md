@@ -18,8 +18,8 @@
 
 ### Test von uWSGI und Python
     vim test.py
-    `# test.py
-    def application(env, start_response):
+    `# test.py`
+    `def application(env, start_response):`
     start_response('200 OK', [('Content-Type','text/html')])
     return ["Hello World"]`
 
