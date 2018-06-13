@@ -8,7 +8,7 @@ WLAN Adapter: Edimax EW-7612UAn v2
 
     sudo apt-get update   
     sudo apt-get dist-upgrade  
-    sudo apt-get install dnsmasq hostapd  
+    sudo apt-get install dnsmasq hostapd vim
     sudo systemctl stop dnsmasq  
     sudo systemctl stop hostapd  
 
