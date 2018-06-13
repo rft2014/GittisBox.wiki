@@ -2,7 +2,10 @@ WLAN Adapter: Edimax EW-7612UAn v2
 
 
 ### Vorbereitung
- 
+
+    dd bs=1M if=[img] of=[DEVICE] (in der Form /dev/sdd)
+    sudo raspi-config (default login pi/raspberry)
+
     sudo apt-get update   
     sudo apt-get dist-upgrade  
     sudo apt-get install dnsmasq hostapd  
