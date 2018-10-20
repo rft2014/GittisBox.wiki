@@ -89,3 +89,8 @@ WLAN Adapter: Edimax EW-7612UAn v2
 ### Aktuelle Version von Nodejs installieren
     curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
     sudo apt-get install -y nodejs
+
+### Konfiguration des Raspi nach Installation
+    Mongo selbst kompiliert, da default Version zu alt war
+    zum automatischen Start von mongod ein crontab mit sudo crontab -e
+    danach im editor @reboot /usr/bin/mongod &
