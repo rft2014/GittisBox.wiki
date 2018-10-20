@@ -94,3 +94,6 @@ WLAN Adapter: Edimax EW-7612UAn v2
     Mongo selbst kompiliert, da default Version zu alt war
     zum automatischen Start von mongod ein crontab mit sudo crontab -e
     danach im editor @reboot /usr/bin/mongod &
+    Fuer node ein shellscript unter /etc/init.d/gittisbox.sh
+    mit sudo chmod +x gittisbox.sh ausfuerbar machen und mit
+    sudo update-rc.d gittisbox.sh defaults ausfuehrbar machen. 
